@@ -56,7 +56,7 @@ The preparation process included:
 # Project files
 
 # Dashboard Preview
-[Power BI Dashboard] (Project Dashboard.png)
+![Power BI Dashboard](Project Dashboard.png)
 
 
 
