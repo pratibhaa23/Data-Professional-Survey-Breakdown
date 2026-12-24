@@ -53,7 +53,8 @@ The preparation process included:
 
 6. A significant proportion of respondents consider entering the data industry neither easy nor difficult.
 
-# Project Files
+## Project Files
+![Power BI Dashboard](./Data professional survey breakdown.pbix)
 
 
 
